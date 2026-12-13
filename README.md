@@ -409,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/KhushiSharma006/DS-Algo-on-Leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/KhushiSharma006/DS-Algo-on-Leetcode/tree/master/0856-score-of-parentheses) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/KhushiSharma006/DS-Algo-on-Leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/KhushiSharma006/DS-Algo-on-Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2409-count-days-spent-together](https://github.com/KhushiSharma006/DS-Algo-on-Leetcode/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/KhushiSharma006/DS-Algo-on-Leetcode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KhushiSharma006/DS-Algo-on-Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
